@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛍️ Customer & Product Intelligence
 
 An end-to-end **Customer & Product Intelligence platform** built for **ShopSphere**, a fictional e-commerce company.
@@ -592,3 +593,6 @@ BUSINESS INSIGHTS
 ```
 
 The goal is not only to visualize data, but to build a complete analytical system that helps businesses understand **customers, products, revenue, profitability, churn, risk, and retention opportunities**.
+=======
+# Customer-Product-Intelligence
+>>>>>>> 6b10a0a0ddf0dacf0b171393130042f0381f7d1b
